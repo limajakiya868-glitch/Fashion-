@@ -1,0 +1,26 @@
+body {
+  background-color: #fafafa;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.product-card {
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+.product-img {
+  height: 260px;
+  object-fit: cover;
+}
+.hero {
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+    url("https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1600") center/cover;
+  min-height: 70vh;
+  color: white;
+}
+.category-card img {
+  height: 200px;
+  object-fit: cover;
+}
